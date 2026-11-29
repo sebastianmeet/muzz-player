@@ -93,6 +93,26 @@ Poți folosi și `"skip": true` ca să excluzi un fișier din playlist fără s�
 `cover` și `duration` sunt opționale. URL-urile pot fi relative la folderul playerului sau absolute
 (dacă fișierele audio sunt găzduite în altă parte).
 
+## Importă muzica din canal
+
+1. În Telegram Desktop, deschide canalul și alege **⋮ → Export chat history**.
+2. Bifează **Files**, selectează formatul **JSON** și așteaptă finalizarea exportului. Lasă
+   intervalul de la primul mesaj până în prezent.
+3. Din `player/`, rulează:
+
+   ```powershell
+   node tools/import-telegram.mjs "C:\cale\spre\result.json" "C:\cale\spre\muzz-import"
+   ```
+
+Importul generează `playlist.json` și folderul `audio/` în destinația nouă. Păstrează fiecare
+postare audio, în ordinea din canal (cele mai noi sus), și folosește duratele din Telegram.
+Dacă exportul nu include un fișier audio, comanda se oprește înainte să scrie playlistul final.
+
+Pentru o bibliotecă mai mare decât poate găzdui GitHub Pages, încarcă fișierele din `audio/`
+ca asset-uri ale unui GitHub Release. La import poți transmite URL-ul acelui release ca al treilea
+argument, de exemplu `https://github.com/sebastianmeet/muzz-player/releases/download/TAG`.
+GitHub Pages servește interfața și `playlist.json`, iar fișierele audio sunt redate din release.
+
 ## Publicare
 
 Playerul are nevoie de un site static cu **HTTPS**. Variante bune:
@@ -123,28 +143,26 @@ git push
 GitHub Pages redesenează site-ul automat. Folderul `player/` este un repo git separat; dacă
 inițializezi un repo în folderul părinte, tratează-l ca submodul sau exclude-l.
 
-## Mini App în BotFather
+## Aplicația principală și butonul „Open”
 
-1. Deschide [@BotFather](https://t.me/BotFather).
-2. `/mybots` → alege botul (`@persai_bot`) → **Bot Settings** → **Configure Mini App**.
-3. **Enable Mini App**.
-4. Pune URL-ul public al playerului (ex. `https://sebastianmeet.github.io/muzz-player/`).
-5. Alege un short name simplu, de exemplu `player`.
-6. Linkul Mini App va fi `https://t.me/persai_bot/player`.
+1. Din contul care deține botul, deschide [@BotFather](https://t.me/BotFather) și trimite `/mybots`.
+2. Alege `@persai_bot` → **Bot Settings** → **Configure Mini App** → **Enable Mini App**.
+3. Trimite URL-ul `https://sebastianmeet.github.io/muzz-player/`.
 
-După ce schimbi URL-ul în BotFather, închide și redeschide Mini App-ul; Telegram ține minte versiunea
-veche până la următoarea deschidere.
+[Linkul aplicației principale](https://t.me/persai_bot?startapp) deschide playerul în Telegram.
+În Telegram Desktop, **Open** apare în dreptul conversației citite cu botul. Canalul poate deschide
+aceeași aplicație printr-un buton într-o postare.
 
 ## Postare în canal
 
 Din folderul `telegram-channel/`:
 
 ```
-# Buton către site-ul public (merge imediat, chiar înainte de BotFather)
-node telegram.mjs player --url https://sebastianmeet.github.io/muzz-player/ --pin
+# Buton către aplicația principală (după activarea în BotFather)
+node telegram.mjs player --url "https://t.me/persai_bot?startapp"
 
-# Buton către Mini App-ul configurat în BotFather
-node telegram.mjs player --app player --pin
+# Buton către site-ul public
+node telegram.mjs player --url https://sebastianmeet.github.io/muzz-player/
 ```
 
 Comanda trimite un mesaj în canal cu un buton inline. `--pin` fixează mesajul (botul are nevoie de
@@ -169,8 +187,8 @@ node telegram.mjs delete --category player --yes
   diacriticile și spațiile encodate.
 - **GitHub Pages arată 404** — așteaptă 1–2 minute după primul deploy și verifică să existe
   `.nojekyll` în rădăcina site-ului.
-- **Mini App-ul nu se deschide** — verifică în BotFather că URL-ul este HTTPS și că short name-ul
-  există; apoi redeschide linkul `https://t.me/<bot>/<short_name>`.
+- **Mini App-ul nu se deschide** — verifică în BotFather că aplicația principală este activă și are
+  URL-ul HTTPS corect, apoi redeschide `https://t.me/persai_bot?startapp` în Telegram.
 
 ## Copyright
 

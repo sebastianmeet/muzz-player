@@ -2,124 +2,1444 @@
   "channel": "muzz",
   "tracks": [
     {
-      "title": "Из-за тебя",
-      "artist": "Akmal'",
-      "url": "audio/Akmal'%20%E2%80%94%20%D0%98%D0%B7-%D0%B7%D0%B0%20%D1%82%D0%B5%D0%B1%D1%8F%20%EF%BD%9C%20%D0%9F%D0%A0%D0%95%D0%9C%D0%AC%D0%95%D0%A0%D0%90%20MOOD%20VIDEO%20%5BUcBfDtZN4UI%5D.mp3",
-      "duration": 172.3
+      "title": "Танцуй Тимур Timbigfamily Club remix",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/775.mp3",
+      "duration": 240
     },
     {
-      "title": "А если это любовь?",
-      "artist": "HammAli & Navai",
-      "url": "audio/HammAli%20%26%20Navai%20-%20%D0%90%20%D0%B5%D1%81%D0%BB%D0%B8%20%D1%8D%D1%82%D0%BE%20%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%EF%BC%9F%20%5BBsBDB11nl1Y%5D.mp3",
-      "duration": 241.2
+      "title": "Miyagi & Эндшпиль feat Рем Дигга I Got Love nidQCt",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/774.mp3",
+      "duration": 274
     },
     {
-      "title": "Люби меня",
-      "artist": "Miyagi & Эндшпиль",
-      "url": "audio/%F0%9D%95%84%F0%9D%95%9A%F0%9D%95%AA%F0%9D%95%92%F0%9D%95%98%F0%9D%95%9A%20%20%26%20%20%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C%20%20%D0%9B%D1%8E%D0%B1%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%5BYXlmfQUtU-c%5D.mp3",
-      "duration": 318.4
+      "title": "Молодые ветра",
+      "artist": "7Б",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/773.mp3",
+      "duration": 272
     },
     {
-      "title": "I Got Love",
-      "artist": "Miyagi & Эндшпиль feat. Рем Дигга",
-      "url": "audio/Miyagi%20%26%20%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C%20feat.%20%D0%A0%D0%B5%D0%BC%20%D0%94%D0%B8%D0%B3%D0%B3%D0%B0%20-%20I%20Got%20Love%20(Official%20Video)%20%5BnidQCt_HEsY%5D.mp3",
-      "duration": 274.1
+      "title": "Эльбрус Джанмирзоев Чародейка официальный видеоклип",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/772.mp3",
+      "duration": 270
     },
     {
-      "title": "Самая",
-      "artist": "MiyaGi & Эндшпиль, Amigo",
-      "url": "audio/MiyaGi%20%26%20%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C%2C%20Amigo%20-%20%D0%A1%D0%B0%D0%BC%D0%B0%D1%8F%20%5BAO8dJ5kbruE%5D.mp3",
-      "duration": 287.4
+      "title": "Ночь",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/771.mp3",
+      "duration": 329
+    },
+    {
+      "title": "Выхода нет",
+      "artist": "СПЛИН",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/770.mp3",
+      "duration": 230
+    },
+    {
+      "title": "Нам С Тобой",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/769.mp3",
+      "duration": 291
+    },
+    {
+      "title": "Смысловые Галлюцинации Вечно Молодой клип",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/767.mp3",
+      "duration": 114
+    },
+    {
+      "title": "Муравейник",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/766.mp3",
+      "duration": 318
+    },
+    {
+      "title": "БОМЖ",
+      "artist": "Сектор Газа",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/765.mp3",
+      "duration": 223
+    },
+    {
+      "title": "Легенда",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/764.mp3",
+      "duration": 251
+    },
+    {
+      "title": "Самая Грустная и Гипнотическая песня Виктора Цоя | Victor Tsoy's",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/763.mp3",
+      "duration": 350
+    },
+    {
+      "title": "Виктор Цой Красно желтые Дни",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/762.mp3",
+      "duration": 351
+    },
+    {
+      "title": "ПРЕМЬЕРА!!! группа ＂БУМЕR＂ Не плачь",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/761.mp3",
+      "duration": 276
+    },
+    {
+      "title": "Виктор Цой Когда Твоя Девушка Больна",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/760.mp3",
+      "duration": 260
+    },
+    {
+      "title": "Полина Гагарина Кукушка OST Битва за Севастополь",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/759.mp3",
+      "duration": 201
+    },
+    {
+      "title": "Звезда",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/758.mp3",
+      "duration": 271
+    },
+    {
+      "title": "Камчатка [hdqp y5kgEE]",
+      "artist": "В.Цой и гр.Кино",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/756.mp3",
+      "duration": 239
+    },
+    {
+      "title": "МакSим Знаешь ли ты официальный клип",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/755.mp3",
+      "duration": 246
+    },
+    {
+      "title": "Кипелов Я свободен",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/753.mp3",
+      "duration": 438
+    },
+    {
+      "title": "КИНО Звезда по имени Солнце",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/751.mp3",
+      "duration": 177
+    },
+    {
+      "title": "Desert Rose",
+      "artist": "Sting",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/750.mp3",
+      "duration": 283
+    },
+    {
+      "title": "КИНО | ПЕРЕМЕН!!!",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/749.mp3",
+      "duration": 282
+    },
+    {
+      "title": "Звезда",
+      "artist": "КИНО",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/748.mp3",
+      "duration": 263
+    },
+    {
+      "title": "Баста На заре «Альянс» Cover",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/747.mp3",
+      "duration": 310
+    },
+    {
+      "title": "КИНО | ВОЙНА",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/746.mp3",
+      "duration": 244
+    },
+    {
+      "title": "The Show Must Go On (Live)",
+      "artist": "Queen",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/745.mp3",
+      "duration": 254
+    },
+    {
+      "title": "Беспечный ангел",
+      "artist": "Ария",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/744.mp3",
+      "duration": 238
+    },
+    {
+      "title": "Кино Закрой за мной дверь, я ухожу",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/743.mp3",
+      "duration": 252
+    },
+    {
+      "title": "КИНО | ЭЛЕКТРИЧКА",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/742.mp3",
+      "duration": 267
+    },
+    {
+      "title": "NENSI ⧸ Нэнси Дым Сигарет с Ментолом Official Studio AVI",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/741.mp3",
+      "duration": 369
+    },
+    {
+      "title": "Алла Пугачёва Позови меня с собой Official HD Video",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/740.mp3",
+      "duration": 262
+    },
+    {
+      "title": "Восьмиклассница [w5jU lVQt4o]",
+      "artist": "Кино",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/739.mp3",
+      "duration": 163
+    },
+    {
+      "title": "КИНО | Стук | 16 9",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/738.mp3",
+      "duration": 220
+    },
+    {
+      "title": "Как на войне Официальный клип ⧸",
+      "artist": "Агата Кристи",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/737.mp3",
+      "duration": 242
+    },
+    {
+      "title": "Апрель (Stive Morgan Remix)",
+      "artist": "Кино",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/736.mp3",
+      "duration": 240
+    },
+    {
+      "title": "Mr Credo ＂Чудная долина＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/735.mp3",
+      "duration": 242
+    },
+    {
+      "title": "КИНО | Следи За Собой",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/734.mp3",
+      "duration": 299
+    },
+    {
+      "title": "Sting Shape of My Heart",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/733.mp3",
+      "duration": 280
+    },
+    {
+      "title": "Mr Credo ＂Медляк＂ Official track",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/732.mp3",
+      "duration": 269
+    },
+    {
+      "title": "Хочешь?",
+      "artist": "Земфира",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/731.mp3",
+      "duration": 221
+    },
+    {
+      "title": "КИНО | Последний Герой [7ZS x7n0qgM]",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/730.mp3",
+      "duration": 184
+    },
+    {
+      "title": "Modern Talking Cheri Cheri Lady",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/729.mp3",
+      "duration": 197
+    },
+    {
+      "title": "Искала",
+      "artist": "Земфира",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/728.mp3",
+      "duration": 210
+    },
+    {
+      "title": "КИНО | КУКУШКА",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/727.mp3",
+      "duration": 387
     },
     {
       "title": "Рапапам",
       "artist": "MiyaGi, Эндшпиль, 9 Грамм",
-      "url": "audio/MiyaGi%2C%20%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C%2C%209%20%D0%93%D1%80%D0%B0%D0%BC%D0%BC%20%E2%80%93%20%D0%A0%D0%B0%D0%BF%D0%B0%D0%BF%D0%B0%D0%BC%20%5BRkfMKfUhsKY%5D.mp3",
-      "duration": 334.5
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/726.mp3",
+      "duration": 334
     },
     {
-      "title": "Вечера",
-      "artist": "Rauf Faik",
-      "url": "audio/Rauf%20Faik%20-%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0%20(Official%20video)%20%5BBVXtQxkCrdU%5D.mp3",
-      "duration": 78.6
+      "title": "До скорой встречи",
+      "artist": "Звери",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/725.mp3",
+      "duration": 307
     },
     {
-      "title": "Быть может ты услышишь меня",
+      "title": "Спокойная ночь Live",
+      "artist": "КИНО",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/724.mp3",
+      "duration": 393
+    },
+    {
+      "title": "Батарейка",
+      "artist": "Жуки",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/723.mp3",
+      "duration": 225
+    },
+    {
+      "title": "Печаль [Ремейк]",
+      "artist": "КИНО",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/722.mp3",
+      "duration": 321
+    },
+    {
+      "title": "Метель",
+      "artist": "ДДТ",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/721.mp3",
+      "duration": 454
+    },
+    {
+      "title": "Невесёлая песня",
+      "artist": "КИНО",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/720.mp3",
+      "duration": 245
+    },
+    {
+      "title": "Гуф Письмо домой Альбом Сам и",
       "artist": "",
-      "url": "audio/%D0%91%D1%8B%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%20%D1%82%D1%8B%20%D1%83%D1%81%D0%BB%D1%8B%D1%88%D0%B8%D1%88%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8F%20%5BkB3_8DXUuiU%5D.mp3",
-      "duration": 166.5
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/719.mp3",
+      "duration": 277
     },
     {
-      "title": "Быть может ты услышишь меня (versiunea 2)",
+      "title": "Кино Место для шага вперед",
       "artist": "",
-      "url": "audio/%D0%91%D1%8B%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%20%D1%82%D1%8B%20%D1%83%D1%81%D0%BB%D1%8B%D1%88%D0%B8%D1%88%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8F%20%5Bmj_7ypIsf_I%5D.mp3",
-      "duration": 166.5
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/718.mp3",
+      "duration": 216
     },
     {
-      "title": "Любовь и боль",
-      "artist": "Ваграм Вазян",
-      "url": "audio/%D0%92%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%20%D0%92%D0%B0%D0%B7%D1%8F%D0%BD%20%20-%20%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20%D0%B8%20%D0%B1%D0%BE%D0%BB%D1%8C%20(Official%20video)%20%5BwBaiYSuqOY8%5D.mp3",
-      "duration": 280.2
+      "title": "Режиссер Официальный клип!",
+      "artist": "Градусы",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/717.mp3",
+      "duration": 233
     },
     {
-      "title": "Письмо домой",
-      "artist": "Гуф",
-      "url": "audio/%D0%93%D1%83%D1%84%20-%20%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9%20(%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC%20%D0%A1%D0%B0%D0%BC%20%D0%B8)%20%5BQw83BuljEJA%5D.mp3",
-      "duration": 277.6
-    },
-    {
-      "title": "Под твоим окном",
-      "artist": "Жека Басотский",
-      "url": "audio/%D0%96%D0%B5%D0%BA%D0%B0%20%D0%91%D0%B0%D1%81%D0%BE%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20-%20%D0%9F%D0%BE%D0%B4%20%D0%A2%D0%B2%D0%BE%D0%B8%D0%BC%20%D0%9E%D0%BA%D0%BD%D0%BE%D0%BC%20%5BpXJ5k2CPCEI%5D.mp3",
-      "duration": 182.2
-    },
-    {
-      "title": "Ангелом быть",
-      "artist": "Ислам Идигов",
-      "url": "audio/%D0%98%D1%81%D0%BB%D0%B0%D0%BC%20%D0%98%D0%B4%D0%B8%D0%B3%D0%BE%D0%B2%20-%20%D0%90%D0%BD%D0%B3%D0%B5%D0%BB%D0%BE%D0%BC%20%D0%B1%D1%8B%D1%82%D1%8C%202021%20New%20%5BET8u4dNeP0U%5D.mp3",
-      "duration": 192.4
-    },
-    {
-      "title": "В сигаретном дыму",
-      "artist": "Ислам Идигов",
-      "url": "audio/%D0%98%D1%81%D0%BB%D0%B0%D0%BC%20%D0%98%D0%B4%D0%B8%D0%B3%D0%BE%D0%B2%20-%20%D0%92%20%D1%81%D0%B8%D0%B3%D0%B0%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D0%BC%20%D0%B4%D1%8B%D0%BC%D1%83%20%5Bw77QqG66gO4%5D.mp3",
-      "duration": 179.1
-    },
-    {
-      "title": "Годы прошли",
-      "artist": "Ислам Идигов",
-      "url": "audio/%D0%98%D1%81%D0%BB%D0%B0%D0%BC%20%D0%98%D0%B4%D0%B8%D0%B3%D0%BE%D0%B2%20-%20%D0%93%D0%BE%D0%B4%D1%8B%20%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%B8%20new%202020%20%5BxAgozsaz_Mk%5D.mp3",
-      "duration": 234.3
-    },
-    {
-      "title": "Душа моя полна",
-      "artist": "Ислам Идигов",
-      "url": "audio/%D0%98%D1%81%D0%BB%D0%B0%D0%BC%20%D0%98%D0%B4%D0%B8%D0%B3%D0%BE%D0%B2%20-%20%D0%94%D1%83%D1%88%D0%B0%20%D0%BC%D0%BE%D1%8F%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%B0%20%5BxPGBm7wD37k%5D.mp3",
-      "duration": 164.3
-    },
-    {
-      "title": "Отпускаю тебя",
-      "artist": "Ислам Идигов",
-      "url": "audio/%D0%98%D1%81%D0%BB%D0%B0%D0%BC%20%D0%98%D0%B4%D0%B8%D0%B3%D0%BE%D0%B2%20%E2%80%94%20%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D1%8E%20%D1%82%D0%B5%D0%B1%D1%8F%20%5BnEeMKV6GY_A%5D.mp3",
-      "duration": 118.2
-    },
-    {
-      "title": "Милые зеленые глаза",
+      "title": "Кино Кончится лето ⧸ Kino Leto",
       "artist": "",
-      "url": "audio/%D0%9C%D0%B8%D0%BB%D1%8B%D0%B5%20%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0%20%5BuXErrj9Gizk%5D.mp3",
-      "duration": 183.9
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/716.mp3",
+      "duration": 354
     },
     {
-      "title": "Твоя нежная походка (original)",
+      "title": "Снег идет",
+      "artist": "Глюк`ozа",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/715.mp3",
+      "duration": 235
+    },
+    {
+      "title": "Виктор Цой и группа ＂КИНО＂ ＂Война＂",
       "artist": "",
-      "url": "audio/%D0%A2%D0%B2%D0%BE%D1%8F%20%D0%9D%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%D0%BA%D0%B0%20-%20%D0%9E%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%20%5BVeOqfhz21Lk%5D.mp3",
-      "duration": 272.3
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/714.mp3",
+      "duration": 254
     },
     {
-      "title": "Твоя нежная походка",
-      "artist": "Тимур Муцураев",
-      "url": "audio/%D0%A2%D0%B2%D0%BE%D1%8F%20%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%BE%D1%85%D0%BE%D0%B4%D0%BA%D0%B0-%D0%A2%D0%B8%D0%BC%D1%83%D1%80%20%D0%9C%D1%83%D1%86%D1%83%D1%80%D0%B0%D0%B5%D0%B2.%D0%A2%D0%B5%D0%BA%D1%81%D1%82%20%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%20%5Bs2c5YZ9ejn0%5D.mp3",
-      "duration": 193.8
+      "title": "Кончится лето",
+      "artist": "Кино",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/713.mp3",
+      "duration": 361
+    },
+    {
+      "title": "Виктор Цой ＂Группа крови＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/712.mp3",
+      "duration": 240
+    },
+    {
+      "title": "Спокойная ночь PGP5vshfbQ",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/711.mp3",
+      "duration": 389
+    },
+    {
+      "title": "Сказка",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/710.mp3",
+      "duration": 361
+    },
+    {
+      "title": "Печаль",
+      "artist": "Виктор Цой",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/709.mp3",
+      "duration": 314
+    },
+    {
+      "title": "Виктор Цой Песня Без Слов",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/708.mp3",
+      "duration": 297
+    },
+    {
+      "title": "Виктор Цой Пачка Сигарет",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/707.mp3",
+      "duration": 277
+    },
+    {
+      "title": "VILLIAN, madk1d ДИНАСТИЯ",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/573.mp3",
+      "duration": 164
+    },
+    {
+      "title": "ozon (slowed by kirman)",
+      "artist": "nuor garsas",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/568.mp3",
+      "duration": 237
+    },
+    {
+      "title": "Тебя нежно грубо [a0 d6XlZIaY]",
+      "artist": "TARAS",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/567.mp3",
+      "duration": 220
+    },
+    {
+      "title": "Serge Devant Addicted slowed | TikTok remix | KIRMAN",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/565.mp3",
+      "duration": 241
+    },
+    {
+      "title": "Магистрали",
+      "artist": "TARA202",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/563.mp3",
+      "duration": 212
+    },
+    {
+      "title": "Roller Sis (slowed)",
+      "artist": "Se Thelo",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/562.mp3",
+      "duration": 307
+    },
+    {
+      "title": "Emotions (slowed by kirman)",
+      "artist": "Sako Isoyan",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/558.mp3",
+      "duration": 393
+    },
+    {
+      "title": "Есенин",
+      "artist": "Navai, MONA",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/557.mp3",
+      "duration": 170
+    },
+    {
+      "title": "Forever Young Deep House Remix",
+      "artist": "Alphaville",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/442.mp3",
+      "duration": 445
+    },
+    {
+      "title": "Smack That ft. Eminem",
+      "artist": "Akon",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/441.mp3",
+      "duration": 213
+    },
+    {
+      "title": "Из за тебя",
+      "artist": "Akmal'",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/440.mp3",
+      "duration": 172
+    },
+    {
+      "title": "Ace of Base Happy Nation",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/437.mp3",
+      "duration": 211
+    },
+    {
+      "title": "10",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/436.mp3",
+      "duration": 163
+    },
+    {
+      "title": "9 Грамм Ласковый зверь при уч Alina Orlova",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/435.mp3",
+      "duration": 252
+    },
+    {
+      "title": "9 Грамм Задевая пальцами небеса при уч Roos, Rekket",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/434.mp3",
+      "duration": 191
+    },
+    {
+      "title": "8 Jah Khalib Колыбельная | E G O | ПРЕМЬЕРА АЛЬБОМА",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/433.mp3",
+      "duration": 184
+    },
+    {
+      "title": "Я Буду [HD]",
+      "artist": "5sta Family & 2345",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/432.mp3",
+      "duration": 183
+    },
+    {
+      "title": "5sta Family Зачем Официальное видео",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/431.mp3",
+      "duration": 216
+    },
+    {
+      "title": "$UICIDEBOY$ x POUYA RUNNIN' THRU THE 7TH WITH MY WOADIES",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/430.mp3",
+      "duration": 206
+    },
+    {
+      "title": "$UICIDEBOY$ NEW CHAINS, SAME SHACKLES",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/429.mp3",
+      "duration": 117
+    },
+    {
+      "title": "$uicideboy$ My Flaws Burn Through My Skin Like Demonic",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/428.mp3",
+      "duration": 167
+    },
+    {
+      "title": "$UICIDEBOY$ 1000 BLUNTS Video",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/427.mp3",
+      "duration": 175
+    },
+    {
+      "title": "And To Those I Love, Thanks For Sticking Around",
+      "artist": "$uicideBoy$",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/426.mp3",
+      "duration": 168
+    },
+    {
+      "title": "SPACE COWBOY",
+      "artist": "ZillaKami",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/425.mp3",
+      "duration": 143
+    },
+    {
+      "title": "yung bruh eternal 永遠 prod NBOMe ＊RARE＊",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/424.mp3",
+      "duration": 186
+    },
+    {
+      "title": "Save Me",
+      "artist": "XXXTENTACION",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/423.mp3",
+      "duration": 161
+    },
+    {
+      "title": "SAD!",
+      "artist": "XXXTENTACION",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/422.mp3",
+      "duration": 166
+    },
+    {
+      "title": "XXXTENTACION Let's Pretend We're Numb",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/421.mp3",
+      "duration": 80
+    },
+    {
+      "title": "Whiplash'd",
+      "artist": "Xavier Wulf",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/420.mp3",
+      "duration": 120
+    },
+    {
+      "title": "＂Smoke＂",
+      "artist": "Xavier Wulf",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/419.mp3",
+      "duration": 151
+    },
+    {
+      "title": "She (feat. Frank Ocean)",
+      "artist": "Tyler The Creator",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/418.mp3",
+      "duration": 293
+    },
+    {
+      "title": "Ty Dolla $ign Or Nah feat The Weeknd, Wiz Khalifa & DJ Mustard Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/417.mp3",
+      "duration": 264
+    },
+    {
+      "title": "Trippie Redd, Travis Scott Dark Knight Dummo ft Travis Scott",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/416.mp3",
+      "duration": 256
+    },
+    {
+      "title": "Mo Bamba",
+      "artist": "Sheck Wes",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/415.mp3",
+      "duration": 185
+    },
+    {
+      "title": "Trippie Redd ＂Love Scars＂ | Pigeons & Planes",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/414.mp3",
+      "duration": 153
+    },
+    {
+      "title": "Sessions (feat. Lucki)",
+      "artist": "Sharkey",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/413.mp3",
+      "duration": 212
+    },
+    {
+      "title": "Travis Scott feat Young Thug & M I A FRANCHISE Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/412.mp3",
+      "duration": 235
+    },
+    {
+      "title": "Scream My Name.",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/411.mp3",
+      "duration": 128
+    },
+    {
+      "title": "SKELETONS",
+      "artist": "Travis Scott",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/410.mp3",
+      "duration": 147
+    },
+    {
+      "title": "The Box",
+      "artist": "Roddy Ricch",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/409.mp3",
+      "duration": 212
+    },
+    {
+      "title": "Travis Scott SICKO MODE ft Drake",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/408.mp3",
+      "duration": 322
+    },
+    {
+      "title": "RAF [ eLryuBCO-M]",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/407.mp3",
+      "duration": 148
+    },
+    {
+      "title": "Travis Scott My Eyes Second Half Extended",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/406.mp3",
+      "duration": 300
+    },
+    {
+      "title": "Swang",
+      "artist": "Rae Sremmurd",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/405.mp3",
+      "duration": 228
+    },
+    {
+      "title": "KICK OUT",
+      "artist": "Travis Scott",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/404.mp3",
+      "duration": 119
+    },
+    {
+      "title": "Rae Sremmurd Black Beatles ft Gucci Mane",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/403.mp3",
+      "duration": 292
+    },
+    {
+      "title": "COFFEE BEAN",
+      "artist": "Travis Scott",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/402.mp3",
+      "duration": 210
+    },
+    {
+      "title": "Post Malone rockstar ft 21 Savage",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/401.mp3",
+      "duration": 241
+    },
+    {
+      "title": "Travis Scott BUTTERFLY EFFECT EyZUTDAH0U",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/400.mp3",
+      "duration": 212
+    },
+    {
+      "title": "Post Malone Congratulations ft Quavo",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/399.mp3",
+      "duration": 226
+    },
+    {
+      "title": "ASTROTHUNDER",
+      "artist": "Travis Scott",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/398.mp3",
+      "duration": 144
+    },
+    {
+      "title": "PLAYBOI CARTI SPACESHIP SLOWED + REVERB + 528HZ",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/397.mp3",
+      "duration": 217
+    },
+    {
+      "title": "Timeless [5EpyN 6dqyk]",
+      "artist": "The Weeknd, Playboi Carti",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/396.mp3",
+      "duration": 256
+    },
+    {
+      "title": "Magnolia [oCveByMXd 0]",
+      "artist": "Playboi Carti",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/395.mp3",
+      "duration": 204
+    },
+    {
+      "title": "PRIDE. (Kendrick Lamar) [PART 2]",
+      "artist": "Snowfall",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/394.mp3",
+      "duration": 132
+    },
+    {
+      "title": "Location",
+      "artist": "Playboi Carti",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/393.mp3",
+      "duration": 168
+    },
+    {
+      "title": "Flex ft. Leven Kali [aNuDJ JZHmQ]",
+      "artist": "Playboi Carti",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/392.mp3",
+      "duration": 240
+    },
+    {
+      "title": "SKI MASK THE SLUMP GOD GONE INTERLUDE SHOT BY ; METROBLU",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/391.mp3",
+      "duration": 106
+    },
+    {
+      "title": "Playboi Carti EVIL J0RDAN Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/390.mp3",
+      "duration": 124
+    },
+    {
+      "title": "Offset & Metro Boomin ＂Ric Flair Drip＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/389.mp3",
+      "duration": 172
+    },
+    {
+      "title": "WESPN",
+      "artist": "Sheck Wes",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/388.mp3",
+      "duration": 273
+    },
+    {
+      "title": "Lil Peep (PERFECTLY EXTENDED) [uhPB rQ7jnQ]",
+      "artist": "nuts",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/387.mp3",
+      "duration": 155
+    },
+    {
+      "title": "downtown",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/386.mp3",
+      "duration": 121
+    },
+    {
+      "title": "NLE Choppa ft 41 Kyle richh, jenn carter, TATA Or What Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/385.mp3",
+      "duration": 195
+    },
+    {
+      "title": "castles ft. Lil Tracy",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/384.mp3",
+      "duration": 144
+    },
+    {
+      "title": "Pure Water",
+      "artist": "Mustard, Migos",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/383.mp3",
+      "duration": 194
+    },
+    {
+      "title": "beamer boy",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/382.mp3",
+      "duration": 203
+    },
+    {
+      "title": "Lil Peep Awful Things feat Lil Tracy",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/381.mp3",
+      "duration": 213
+    },
+    {
+      "title": "Migos Walk It Talk It ft Drake",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/380.mp3",
+      "duration": 327
+    },
+    {
+      "title": "Stoned",
+      "artist": "Mac Miller",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/379.mp3",
+      "duration": 243
+    },
+    {
+      "title": "Lil B B O R Birth Of Rap BASED MUSIC VIDEO DIRECTED BY LIL B!!!!!",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/378.mp3",
+      "duration": 231
+    },
+    {
+      "title": "ATM",
+      "artist": "Don Toliver",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/377.mp3",
+      "duration": 192
+    },
+    {
+      "title": "Self Care",
+      "artist": "Mac Miller",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/376.mp3",
+      "duration": 347
+    },
+    {
+      "title": "Bathing Ape",
+      "artist": "Lelo",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/375.mp3",
+      "duration": 137
+    },
+    {
+      "title": "Diplo Wish feat Trippie Redd",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/374.mp3",
+      "duration": 178
+    },
+    {
+      "title": "Kodak Black Roll In Peace feat XXXTentacion Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/372.mp3",
+      "duration": 269
+    },
+    {
+      "title": "Panda",
+      "artist": "Desiigner",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/371.mp3",
+      "duration": 242
+    },
+    {
+      "title": "Mojo So Dope (Music Video HD)",
+      "artist": "KiD CuDi",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/370.mp3",
+      "duration": 239
+    },
+    {
+      "title": "god im sad as shit",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/368.mp3",
+      "duration": 188
+    },
+    {
+      "title": "2 Phones [oiY iKSpWLM]",
+      "artist": "Kevin Gates",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/367.mp3",
+      "duration": 263
+    },
+    {
+      "title": "RIP",
+      "artist": "LUCKI",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/366.mp3",
+      "duration": 123
+    },
+    {
+      "title": "Lil Peep & Lederrick suck my blood",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/365.mp3",
+      "duration": 130
+    },
+    {
+      "title": "Swimming Pools (Drank)",
+      "artist": "Kendrick Lamar",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/364.mp3",
+      "duration": 231
+    },
+    {
+      "title": "comehelpglo don't put me in the dark",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/363.mp3",
+      "duration": 181
+    },
+    {
+      "title": "Betrayed ( ⧸ Video)",
+      "artist": "Lil Xan",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/362.mp3",
+      "duration": 230
+    },
+    {
+      "title": "Star Shopping",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/361.mp3",
+      "duration": 142
+    },
+    {
+      "title": "Chris Travis Let Me Flex",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/360.mp3",
+      "duration": 206
+    },
+    {
+      "title": "HUMBLE.",
+      "artist": "Kendrick Lamar",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/359.mp3",
+      "duration": 183
+    },
+    {
+      "title": "DNA.",
+      "artist": "Kendrick Lamar",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/358.mp3",
+      "duration": 285
+    },
+    {
+      "title": "Lil Peep, Lil Tracy i crash, u crash",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/357.mp3",
+      "duration": 157
+    },
+    {
+      "title": "shame on u",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/356.mp3",
+      "duration": 111
+    },
+    {
+      "title": "H20 [9 rB39KfZM4]",
+      "artist": "Chris Travis",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/355.mp3",
+      "duration": 244
+    },
+    {
+      "title": "A.D.H.D",
+      "artist": "Kendrick Lamar",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/354.mp3",
+      "duration": 225
+    },
+    {
+      "title": "sex [last nite]",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/353.mp3",
+      "duration": 143
+    },
+    {
+      "title": "white tee [fudsUhWAG o]",
+      "artist": "lil peep w⧸ yung bruh",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/352.mp3",
+      "duration": 136
+    },
+    {
+      "title": "Diamonds Pt.1",
+      "artist": "Chris Travis",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/351.mp3",
+      "duration": 206
+    },
+    {
+      "title": "Kanye West Runaway Video Version ft Pusha T",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/350.mp3",
+      "duration": 277
+    },
+    {
+      "title": "Save That Shit",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/349.mp3",
+      "duration": 231
+    },
+    {
+      "title": "3005",
+      "artist": "Childish Gambino",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/348.mp3",
+      "duration": 255
+    },
+    {
+      "title": "Falling Down",
+      "artist": "Lil Peep & XXXTENTACION",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/347.mp3",
+      "duration": 198
+    },
+    {
+      "title": "Flashing Lights ft. Dwele",
+      "artist": "Kanye West",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/346.mp3",
+      "duration": 173
+    },
+    {
+      "title": "Lil Peep right here feat Horse Head",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/345.mp3",
+      "duration": 176
+    },
+    {
+      "title": "Lil Peep & Lil Tracy GODS",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/344.mp3",
+      "duration": 164
+    },
+    {
+      "title": "Chief Keef Feat 50 Cent & Wiz Khalifa ＂Hate Bein' Sober＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/343.mp3",
+      "duration": 208
+    },
+    {
+      "title": "Juice WRLD ＂Let Me Know I Wonder Why Freestyle＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/342.mp3",
+      "duration": 215
+    },
+    {
+      "title": "nothing to u",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/341.mp3",
+      "duration": 147
+    },
+    {
+      "title": "Save Me",
+      "artist": "Chief Keef",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/340.mp3",
+      "duration": 190
+    },
+    {
+      "title": "i was all over her (Remaster)",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/339.mp3",
+      "duration": 161
+    },
+    {
+      "title": "Lil peep Nothing really matters supernova ⧸ reflection remix",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/338.mp3",
+      "duration": 217
+    },
+    {
+      "title": "BlocBoy JB & Drake ＂Look Alive＂ Prod By: Tay Keith Official Music",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/337.mp3",
+      "duration": 194
+    },
+    {
+      "title": "Gucci Mane I Get The Bag feat Migos",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/336.mp3",
+      "duration": 217
+    },
+    {
+      "title": "give u the moon",
+      "artist": "Lil Peep",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/335.mp3",
+      "duration": 139
+    },
+    {
+      "title": "BLACK KRAY AKA SICKBOYRARI 4EVA BY MY LONLEY ✧—═デ┳︻✧",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/334.mp3",
+      "duration": 198
+    },
+    {
+      "title": "Future, Metro Boomin, Travis Scott, Playboi Carti Type Shit Official",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/333.mp3",
+      "duration": 228
+    },
+    {
+      "title": "BLACK KRAY $$$ 30 ROUND CLIP KREAYSHAWN VIDEO",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/332.mp3",
+      "duration": 106
+    },
+    {
+      "title": "The Percocet & Stripper Joint",
+      "artist": "Future",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/331.mp3",
+      "duration": 148
+    },
+    {
+      "title": "black kray princess cuts mah wrist prod by smittythebg",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/330.mp3",
+      "duration": 192
+    },
+    {
+      "title": "Honest",
+      "artist": "Baby Keem",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/329.mp3",
+      "duration": 186
+    },
+    {
+      "title": "Solo",
+      "artist": "Future",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/328.mp3",
+      "duration": 267
+    },
+    {
+      "title": "ASAP Rocky ＂Peso＂",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/327.mp3",
+      "duration": 169
+    },
+    {
+      "title": "Mask Off",
+      "artist": "Future",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/326.mp3",
+      "duration": 289
+    },
+    {
+      "title": "LET GO [Prod. AARON MAY] [9ftGdgzWG I]",
+      "artist": "AARON MAY",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/325.mp3",
+      "duration": 171
+    },
+    {
+      "title": "Future Low Life ft The Weeknd",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/324.mp3",
+      "duration": 323
+    },
+    {
+      "title": "I Serve the Base (432Hz)",
+      "artist": "Future",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/323.mp3",
+      "duration": 194
+    },
+    {
+      "title": "A$AP Rocky-Suddenly",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/322.mp3",
+      "duration": 271
+    },
+    {
+      "title": "F＊ck love XXXTENTACIONXXX Ft Trippie Redd",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/321.mp3",
+      "duration": 147
+    },
+    {
+      "title": "A$AP Rocky WHISKEY⧸BLACK DEMARCO",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/320.mp3",
+      "duration": 181
+    },
+    {
+      "title": "4 Raws | [2DIWV5 VGw8]",
+      "artist": "EsDeeKid",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/319.mp3",
+      "duration": 146
+    },
+    {
+      "title": "Wassup",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/318.mp3",
+      "duration": 158
+    },
+    {
+      "title": "EEM TRIPLIN LET YOU KNOW ft $NOT",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/317.mp3",
+      "duration": 168
+    },
+    {
+      "title": "Tailor Swif",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/316.mp3",
+      "duration": 194
+    },
+    {
+      "title": "National Treasures",
+      "artist": "Drake",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/315.mp3",
+      "duration": 208
+    },
+    {
+      "title": "Sundress",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/314.mp3",
+      "duration": 177
+    },
+    {
+      "title": "No Pole [fCeiUX59 FM]",
+      "artist": "Don Toliver",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/313.mp3",
+      "duration": 187
+    },
+    {
+      "title": "A$AP Rocky STOP SNITCHING ft BossMan Dlow",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/312.mp3",
+      "duration": 178
+    },
+    {
+      "title": "A$AP Rocky L$D Explicit",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/311.mp3",
+      "duration": 329
+    },
+    {
+      "title": "STOLE YA FLOW",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/310.mp3",
+      "duration": 199
+    },
+    {
+      "title": "A$AP Rocky Kids Turned Out Fine",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/309.mp3",
+      "duration": 330
+    },
+    {
+      "title": "A$AP Rocky STAY HERE 4 LIFE ft Brent Faiyaz",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/308.mp3",
+      "duration": 346
+    },
+    {
+      "title": "A$AP Rocky Jukebox Joints Explicit ft Joe Fox, Kanye",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/307.mp3",
+      "duration": 258
+    },
+    {
+      "title": "Sandman [0 3HVeHinDg]",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/306.mp3",
+      "duration": 200
+    },
+    {
+      "title": "A$AP Rocky I Smoked Away My Brain I'm God x Demons Mashup Audio",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/305.mp3",
+      "duration": 191
+    },
+    {
+      "title": "PUNK ROCKY",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/304.mp3",
+      "duration": 296
+    },
+    {
+      "title": "Hun43rd",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/303.mp3",
+      "duration": 244
+    },
+    {
+      "title": "A$AP Rocky Praise The Lord Da Shine ft Skepta Kbj2Zss",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/302.mp3",
+      "duration": 226
+    },
+    {
+      "title": "A$AP Rocky HIGHJACK Audio ft Jessica Pratt",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/301.mp3",
+      "duration": 193
+    },
+    {
+      "title": "PLAYA",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/300.mp3",
+      "duration": 230
+    },
+    {
+      "title": "HELICOPTER",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/299.mp3",
+      "duration": 187
+    },
+    {
+      "title": "A$AP Rocky ORDER OF PROTECTION",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/298.mp3",
+      "duration": 173
+    },
+    {
+      "title": "Goldie",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/297.mp3",
+      "duration": 195
+    },
+    {
+      "title": "NO TRESPASSING",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/296.mp3",
+      "duration": 198
+    },
+    {
+      "title": "A$AP Rocky Fashion Killa Explicit",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/295.mp3",
+      "duration": 285
+    },
+    {
+      "title": "LVL",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/294.mp3",
+      "duration": 221
+    },
+    {
+      "title": "A$AP Rocky Everyday ft Rod Stewart, Miguel, Mark",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/293.mp3",
+      "duration": 276
+    },
+    {
+      "title": "D.M.B.",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/292.mp3",
+      "duration": 293
+    },
+    {
+      "title": "A$AP Rocky Lord Pretty Flacko Jodye 2 LPFJ2",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/291.mp3",
+      "duration": 190
+    },
+    {
+      "title": "Changes",
+      "artist": "A$AP Rocky",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/290.mp3",
+      "duration": 316
+    },
+    {
+      "title": "A$AP Rocky Long Live A$AP Explicit",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/289.mp3",
+      "duration": 296
+    },
+    {
+      "title": "A$AP Rocky Angels Pt 2",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/288.mp3",
+      "duration": 197
+    },
+    {
+      "title": "A$AP Rocky A$AP Forever ft Moby",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/287.mp3",
+      "duration": 240
+    },
+    {
+      "title": "A$AP Rocky 18 Back Home Ft Mos Def, Acyde & A$AP Yams AT LONG LAST",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/286.mp3",
+      "duration": 283
+    },
+    {
+      "title": "A$AP Mob Yamborghini High ft Juicy J",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/285.mp3",
+      "duration": 312
+    },
+    {
+      "title": "A$AP Mob Walk On Water ft Playboi Carti",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/284.mp3",
+      "duration": 237
+    },
+    {
+      "title": "A$AP Mob Perry Aye Audio ft A$AP Rocky, A$AP Nast, Playboi Carti",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/283.mp3",
+      "duration": 148
+    },
+    {
+      "title": "A$AP Mob FYBR First Year Being Rich ft Key!, Playboi",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/282.mp3",
+      "duration": 213
+    },
+    {
+      "title": "A$AP Mob Frat Rules ft A$AP Rocky, Playboi Carti",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/281.mp3",
+      "duration": 220
+    },
+    {
+      "title": "Feels So Good",
+      "artist": "A$AP Mob",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/280.mp3",
+      "duration": 204
+    },
+    {
+      "title": "A$AP Mob BYF ft A$AP Rocky, A$AP Ant, Smooky MarGielaa",
+      "artist": "",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/279.mp3",
+      "duration": 176
+    },
+    {
+      "title": "Plain Jane",
+      "artist": "A$AP Ferg",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/278.mp3",
+      "duration": 194
+    },
+    {
+      "title": "Floor Seats",
+      "artist": "A$AP Ferg",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/277.mp3",
+      "duration": 140
+    },
+    {
+      "title": "Substance",
+      "artist": "03 Greedo",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/276.mp3",
+      "duration": 225
+    },
+    {
+      "title": "Carla's Dreams - Esti Al...",
+      "artist": "Carla's Dreams",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/275.m4a",
+      "duration": 187
+    },
+    {
+      "title": "Money Longer",
+      "artist": "Lil Uzi Vert",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/274.m4a",
+      "duration": 198
+    },
+    {
+      "title": "Ислам Идигов - Годы прош...",
+      "artist": "ILLI TV",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/273.m4a",
+      "duration": 234
+    },
+    {
+      "title": "Ислам Идигов - В детстве...",
+      "artist": "vostokxx1veka TM",
+      "url": "https://github.com/sebastianmeet/muzz-player/releases/download/muzz-audio-20261129/272.m4a",
+      "duration": 171
     }
   ]
 }
