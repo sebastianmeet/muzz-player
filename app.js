@@ -40,7 +40,7 @@
   const SLEEP_STEPS = [0, 15, 30, 60];
 
   const state = {
-    channel: 'Music',
+    channel: 'Muzică',
     tracks: [],
     queue: [],
     qi: 0,
@@ -197,7 +197,7 @@
       ? data
       : (data && Array.isArray(data.tracks) ? data.tracks : []);
 
-    state.channel = (data && !Array.isArray(data) && data.channel) ? String(data.channel) : 'Music';
+    state.channel = (data && !Array.isArray(data) && data.channel) ? String(data.channel) : 'Muzică';
     state.tracks = list
       .filter((track) => track && track.url)
       .map((track, index) => ({
@@ -561,7 +561,7 @@
   }
 
   /* ------------------------------------------------------------------ */
-  /* Sleep timer                                                         */
+  /* Temporizator                                                        */
   /* ------------------------------------------------------------------ */
 
   function updateSleepUI() {
@@ -574,7 +574,7 @@
       return;
     }
 
-    els.sleepLabel.textContent = 'Timer';
+    els.sleepLabel.textContent = 'Somn';
     if (state.sleepUntil) {
       state.sleepUntil = 0;
       state.sleepTotal = 0;
@@ -591,7 +591,7 @@
     state.sleepTotal = 0;
     updateSleepUI();
     if (!audio.paused) audio.pause();
-    toast('Sleep timer încheiat. Muzica a fost oprită.');
+    toast('Temporizatorul s-a încheiat. Muzica a fost oprită.');
   }
 
   function cycleSleep() {
@@ -601,11 +601,11 @@
     if (nextValue === 0) {
       state.sleepTotal = 0;
       state.sleepUntil = 0;
-      toast('Sleep timer oprit.');
+      toast('Temporizator oprit.');
     } else {
       state.sleepTotal = nextValue;
       state.sleepUntil = Date.now() + nextValue * 60 * 1000;
-      toast(`Sleep timer: ${nextValue} minute.`);
+      toast(`Temporizator: ${nextValue} minute.`);
     }
 
     updateSleepUI();
@@ -1002,7 +1002,7 @@
       await loadPlaylist();
     } catch (error) {
       state.tracks = [];
-      els.channel.textContent = 'Music';
+      els.channel.textContent = 'Muzică';
       els.meta.textContent = 'Playlist indisponibil';
       els.title.textContent = 'Playlist indisponibil';
       els.artist.textContent = 'Verifică fișierul playlist.json';

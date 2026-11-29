@@ -7,9 +7,9 @@ Player static pentru canalul **muzz**. Merge deschis și ca pagină web normală
 
 - **Play / pauză**, piesa anterioară / următoare, derulare și volum cu mute.
 - **Shuffle** real: amestecă toată coada, păstrând piesa curentă prima.
-- **Repeat** în trei moduri: oprit, toate piesele, piesa curentă.
+- **Repetare** în trei moduri: oprit, toate piesele, piesa curentă.
 - **Playlist căutabil** după titlu sau artist.
-- **Sleep timer**: 15 / 30 / 60 de minute, apoi oprește muzica.
+- **Temporizator**: 15 / 30 / 60 de minute, apoi oprește muzica.
 - **Media Session**: controale pe ecranul blocat și pe căștile Bluetooth.
 - **Reluare de unde ai rămas**: ultima piesă, poziția, volumul, shuffle și repeat sunt salvate local.
 - **Temă Telegram** (light/dark), haptics și safe-area pentru iPhone.
