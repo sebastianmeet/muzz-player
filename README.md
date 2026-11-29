@@ -111,7 +111,7 @@ Nu publica niciodată `.env` sau tokenul botului. Folderul `player/` nu conține
 1. Deschide [@BotFather](https://t.me/BotFather).
 2. `/mybots` → alege botul (`@persai_bot`) → **Bot Settings** → **Configure Mini App**.
 3. **Enable Mini App**.
-4. Pune URL-ul public al playerului (ex. `https://utilizator.github.io/muzz-player/`).
+4. Pune URL-ul public al playerului (ex. `https://sebastianmeet.github.io/muzz-player/`).
 5. Alege un short name simplu, de exemplu `player`.
 6. Linkul Mini App va fi `https://t.me/persai_bot/player`.
 
@@ -124,7 +124,7 @@ Din folderul `telegram-channel/`:
 
 ```
 # Buton către site-ul public (merge imediat, chiar înainte de BotFather)
-node telegram.mjs player --url https://utilizator.github.io/muzz-player/ --pin
+node telegram.mjs player --url https://sebastianmeet.github.io/muzz-player/ --pin
 
 # Buton către Mini App-ul configurat în BotFather
 node telegram.mjs player --app player --pin
