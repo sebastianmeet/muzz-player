@@ -106,6 +106,23 @@ Playerul are nevoie de un site static cu **HTTPS**. Variante bune:
 
 Nu publica niciodată `.env` sau tokenul botului. Folderul `player/` nu conține secrete.
 
+### GitHub Pages (configurația curentă)
+
+- Repo: [sebastianmeet/muzz-player](https://github.com/sebastianmeet/muzz-player)
+- Site: [sebastianmeet.github.io/muzz-player](https://sebastianmeet.github.io/muzz-player/)
+
+Actualizare:
+
+```
+cd player
+git add -A
+git commit -m "Actualizez playerul"
+git push
+```
+
+GitHub Pages redesenează site-ul automat. Folderul `player/` este un repo git separat; dacă
+inițializezi un repo în folderul părinte, tratează-l ca submodul sau exclude-l.
+
 ## Mini App în BotFather
 
 1. Deschide [@BotFather](https://t.me/BotFather).
@@ -144,6 +161,8 @@ node telegram.mjs delete --category player --yes
 
 - **Nu pornește muzica** — browserul cere un gest al utilizatorului. Apasă butonul play; nu încerca
   autoplay.
+- **Volumul nu se schimbă pe iPhone** — pe iOS volumul este controlat de sistem; sliderul poate să
+  nu aibă efect. Folosește butoanele laterale ale telefonului.
 - **`playlist.json` nu se încarcă** — verifică să fie în același folder cu `index.html` și să fie
   JSON valid.
 - **O piesă dă 404** — URL-ul din playlist trebuie să corespundă exact numelui fișierului, inclusiv
