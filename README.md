@@ -130,8 +130,9 @@ node telegram.mjs player --url https://sebastianmeet.github.io/muzz-player/ --pi
 node telegram.mjs player --app player --pin
 ```
 
-Comanda trimite un mesaj în canal cu un buton inline. `--pin` fixează mesajul. `--silent` trimite
-fără notificare. `--dry-run` arată ce s-ar trimite, fără să posteze.
+Comanda trimite un mesaj în canal cu un buton inline. `--pin` fixează mesajul (botul are nevoie de
+dreptul **Pin Messages**; altfel comanda se oprește înainte de postare). `--silent` trimite fără
+notificare. `--dry-run` arată ce s-ar trimite, fără să posteze.
 
 Postarea este salvată în `data/messages.json` cu categoria `player`, deci o poți șterge cu:
 
