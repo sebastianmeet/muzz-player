@@ -15,6 +15,7 @@
     coverFallback: $('#coverFallback'),
     title: $('#title'),
     artist: $('#artist'),
+    eyebrow: $('#eyebrow'),
     seek: $('#seek'),
     cur: $('#cur'),
     dur: $('#dur'),
@@ -380,6 +381,16 @@
     document.body.classList.toggle('is-playing', playing);
     els.play.setAttribute('aria-label', playing ? 'Pauză' : 'Redă');
     els.play.title = playing ? 'Pauză' : 'Redă';
+
+    if (els.eyebrow) {
+      if (!state.tracks.length || state.currentIndex < 0) {
+        els.eyebrow.textContent = 'Alege o piesă';
+      } else if (playing) {
+        els.eyebrow.textContent = 'Acum redă';
+      } else {
+        els.eyebrow.textContent = audio.currentTime > 0 ? 'În pauză' : 'Pregătit';
+      }
+    }
 
     if ('mediaSession' in navigator) {
       try {
@@ -837,6 +848,7 @@
     els.seek.addEventListener('change', () => {
       state.dragging = false;
       syncSeekUI(audio.currentTime, audio.duration);
+      updatePlayUI();
       updatePositionState();
       save();
     });
@@ -888,6 +900,7 @@
       }
 
       syncSeekUI(audio.currentTime || 0, duration);
+      updatePlayUI();
       updatePositionState();
     });
 

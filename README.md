@@ -11,7 +11,7 @@ Player static pentru canalul **muzz**. Merge deschis și ca pagină web normală
 - **Playlist căutabil** după titlu sau artist.
 - **Temporizator**: 15 / 30 / 60 de minute, apoi oprește muzica.
 - **Media Session**: controale pe ecranul blocat și pe căștile Bluetooth.
-- **Reluare de unde ai rămas**: ultima piesă, poziția, volumul, shuffle și repeat sunt salvate local.
+- **Reluare de unde ai rămas**: ultima piesă, poziția, volumul, shuffle și modul de repetare sunt salvate local.
 - **Temă Telegram** (light/dark), haptics și safe-area pentru iPhone.
 - **Fără dependențe**: HTML, CSS și JavaScript simplu.
 
